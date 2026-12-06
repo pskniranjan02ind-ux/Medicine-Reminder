@@ -70,23 +70,6 @@ Medicine Reminder Web Application Project.
 
 
 
-\## 📸 Project Screenshots
-
-
-
-\### Screenshot 1
-
-!\[Screenshot 1](screenshots/reminder(!).jpeg)
-
-
-
-\### Screenshot 2
-
-!\[Screenshot 2](screenshots/reminder.jpeg)
-
-
-
-\## 🏅 Certificate
 
 
 
@@ -98,5 +81,19 @@ Medicine Reminder Web Application Project.
 
 
 
-!\[Certificate](certificates/certificate(1).jpeg)
+## 📸 Project Screenshots
+
+### Screenshot 1
+<img src="./screenshots/reminder(!).jpeg" width="400">
+
+### Screenshot 2
+<img src="./screenshots/reminder.jpeg" width="400">
+
+## 🏅 Certificates
+
+### Certificate 1
+<img src="./certificates/cerificate.jpeg" width="400">
+
+### Certificate 2
+<img src="./certificates/certificate(1).jpeg" width="400">
 
