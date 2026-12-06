@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Medicine Reminder</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: white;
+            text-align: center;
+        }
+
+        .home {
+            max-width: 300px;
+        }
+
+        h1 {
+            font-size: 32px;
+        }
+
+        p {
+            margin: 20px 0;
+        }
+
+        button {
+            padding: 12px 20px;
+            border: none;
+            background: white;
+            color: #007bff;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="home">
+    <h1>💊 Medicine Reminder</h1>
+    <p>Never miss your medicines. Stay healthy and organized.</p>
+
+    <button onclick="goToApp()">Get Started</button>
+</div>
+
+<script>
+function goToApp() {
+    window.location.href = "reminder.html"; // second page
+}
+</script>
+
+</body>
+</html>

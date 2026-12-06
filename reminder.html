@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medicine Reminder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>💊 Medicine Reminder</h2>
+
+        <!-- Medicine Name -->
+        <input
+            type="text"
+            id="medName"
+            placeholder="Medicine Name"
+            required
+        >
+
+        <!-- Medicine Type -->
+        <select id="medType" required>
+            <option value="">Select Type</option>
+            <option value="Tablet">Tablet</option>
+            <option value="Syrup">Syrup</option>
+            <option value="Injection">Injection</option>
+            <option value="Capsule">Capsule</option>
+        </select>
+
+        <!-- Time -->
+        <div class="time-box">
+
+            <input
+                type="number"
+                id="hour"
+                placeholder="Hour (1-12)"
+                min="1"
+                max="12"
+                required
+            >
+
+            <input
+                type="number"
+                id="minute"
+                placeholder="Minute (0-59)"
+                min="0"
+                max="59"
+                required
+            >
+
+            <select id="ampm">
+                <option value="AM">AM</option>
+                <option value="PM">PM</option>
+            </select>
+
+        </div>
+
+        <!-- Daily Reminder -->
+        <label>
+            <input type="checkbox" id="dailyCheck">
+            🔁 Daily Reminder
+        </label>
+
+        <!-- Date -->
+        <input type="date" id="date">
+
+        <small>📅 Select a date if it is not a daily reminder.</small>
+
+        <!-- Add Reminder -->
+        <button type="button" onclick="setReminder()">
+            Add Reminder
+        </button>
+
+        <!-- Alarm Sound -->
+        <audio id="alarmSound" src="alarm.mp3" preload="auto"></audio>
+
+        <!-- Stop Alarm Button (Hidden Initially) -->
+        <button
+            type="button"
+            id="stopAlarmBtn"
+            onclick="stopAlarm()"
+            style="display: none; background: red;"
+        >
+            🔕 Stop Alarm
+        </button>
+
+        <h3>Reminders</h3>
+
+        <ul id="list"></ul>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
